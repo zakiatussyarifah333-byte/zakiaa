@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #dff1d7, #ffffff, #cce8c1);
+    color: #28543b;
+}
+
+/* Judul */
+h1 {
+    max-width: 850px;
+    margin: 0 auto 25px;
+    padding: 45px 20px;
+    text-align: center;
+    font-size: 32px;
+    color: #39784b;
+    background: linear-gradient(120deg, #c8e6b8, #ffffff, #b9dfaa);
+    border: 1px solid #d2e8c9;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(80, 130, 80, 0.15);
+}
+
+/* Subjudul */
+h1 small {
+    display: block;
+    margin-top: 12px;
+    font-size: 16px;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+/* Kotak daftar */
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(80, 130, 80, 0.15);
+}
+
+/* Daftar pertemuan */
+ol {
+    list-style: none;
+    counter-reset: pertemuan;
+}
+
+ol > li {
+    counter-increment: pertemuan;
+    margin-bottom: 8px;
+}
+
+ol > li > a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 16px;
+    color: #28543b;
+    text-decoration: none;
+    background: linear-gradient(90deg, #f0f8ed, #ffffff);
+    border: 1px solid #e0efda;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+/* Nomor pertemuan */
+ol > li > a::before {
+    content: counter(pertemuan);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #c5e6b8;
+    color: #28543b;
+    font-weight: bold;
+}
+
+/* Efek saat kursor diarahkan */
+ol > li > a:hover {
+    background: linear-gradient(90deg, #cde8c2, #f5fff1);
+    transform: translateX(5px);
+    box-shadow: 0 4px 12px rgba(80, 130, 80, 0.15);
+}
+
+/* Submenu Pertemuan 6 */
+ol > li > ul {
+    list-style: none;
+    margin: 5px 0 12px;
+    padding: 12px 20px 12px 35px;
+    background: #f7fcf5;
+    border: 2px solid #d5e9ce;
+    border-radius: 12px;
+}
+
+ol > li > ul li {
+    border-bottom: 1px solid #e4efe0;
+}
+
+ol > li > ul li:last-child {
+    border-bottom: none;
+}
+
+/* Link submenu */
+ol > li > ul a {
+    display: block;
+    padding: 10px 5px;
+    color: #38694a;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+ol > li > ul a::before {
+    content: "•";
+    margin-right: 12px;
+    color: #62a66a;
+    font-size: 20px;
+}
+
+ol > li > ul a:hover {
+    padding-left: 12px;
+    color: #218447;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        padding: 30px 12px;
+        font-size: 24px;
+    }
+
+    h1 small {
+        font-size: 13px;
+    }
+
+    .container {
+        padding: 12px;
+    }
+
+    ol > li > ul {
+        padding-left: 20px;
+    }
+}   

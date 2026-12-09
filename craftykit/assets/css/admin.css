@@ -1,0 +1,313 @@
+/* ==============================================================
+   CraftyKit - Admin Dashboard & Management Styling
+   Aesthetic Sage Green, Glassmorphic Sidebar & Premium Clean Tables
+   ============================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --admin-sidebar-width: 270px;
+  --admin-header-height: 70px;
+  --admin-sage-dark: #203A1C;
+  --admin-sage-primary: #3E6335;
+  --admin-sage-hover: #4F7B44;
+  --admin-sage-light: #EBF3EA;
+  --admin-border-color: #E2EAE0;
+  --admin-bg-main: #F7FAF7;
+}
+
+body.admin-body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--admin-bg-main);
+  color: #263324;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* -------------------------------------------------------------
+   SIDEBAR
+   ------------------------------------------------------------- */
+.admin-sidebar {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: var(--admin-sidebar-width);
+  background: linear-gradient(180deg, #1A3117 0%, #284724 100%);
+  color: #FFFFFF;
+  z-index: 1000;
+  overflow-y: auto;
+  transition: all 0.3s ease;
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.08);
+}
+
+.admin-sidebar::-webkit-scrollbar {
+  width: 5px;
+}
+.admin-sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+.admin-brand {
+  height: var(--admin-header-height);
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  gap: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.admin-brand .brand-badge {
+  background: #A1C181;
+  color: #1A3117;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.sidebar-nav-heading {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.45);
+  font-weight: 700;
+  padding: 18px 24px 8px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0 14px;
+  margin: 0;
+}
+
+.sidebar-item {
+  margin-bottom: 4px;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+.sidebar-link i {
+  font-size: 1.15rem;
+  width: 22px;
+  text-align: center;
+}
+
+.sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #FFFFFF;
+  transform: translateX(3px);
+}
+
+.sidebar-link.active {
+  background: #A1C181;
+  color: #1A3117;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar-link.active i {
+  color: #1A3117;
+}
+
+/* -------------------------------------------------------------
+   MAIN CONTENT & HEADER
+   ------------------------------------------------------------- */
+.admin-main {
+  margin-left: var(--admin-sidebar-width);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.admin-topbar {
+  height: var(--admin-header-height);
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--admin-border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.admin-content {
+  padding: 30px 32px 50px;
+  flex-grow: 1;
+}
+
+/* -------------------------------------------------------------
+   STATS CARDS (SIA ACCOUNTING FRIENDLY)
+   ------------------------------------------------------------- */
+.card-stat {
+  background: #FFFFFF;
+  border: 1px solid var(--admin-border-color);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(38, 51, 36, 0.04);
+  transition: all 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-stat:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(38, 51, 36, 0.08);
+  border-color: #C8DAC5;
+}
+
+.card-stat-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.stat-icon-revenue {
+  background: #E8F5E9;
+  color: #2E7D32;
+}
+
+.stat-icon-profit {
+  background: #E0F2F1;
+  color: #00796B;
+}
+
+.stat-icon-orders {
+  background: #E3F2FD;
+  color: #1565C0;
+}
+
+.stat-icon-products {
+  background: #FFF3E0;
+  color: #E65100;
+}
+
+.stat-icon-warning {
+  background: #FFEBEE;
+  color: #C62828;
+}
+
+.stat-title {
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #728470;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.stat-value {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: #1F381B;
+  margin-bottom: 4px;
+  line-height: 1.2;
+}
+
+.stat-hint {
+  font-size: 0.8rem;
+  color: #8A9A88;
+}
+
+/* -------------------------------------------------------------
+   TABLES & CARDS
+   ------------------------------------------------------------- */
+.card-admin {
+  background: #FFFFFF;
+  border: 1px solid var(--admin-border-color);
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(38, 51, 36, 0.04);
+  margin-bottom: 24px;
+  overflow: hidden;
+}
+
+.card-admin-header {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--admin-border-color);
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.card-admin-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1F381B;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.table-crafty {
+  margin: 0;
+  vertical-align: middle;
+}
+
+.table-crafty th {
+  background-color: #F8FAF8;
+  color: #4C5D4A;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+  padding: 14px 18px;
+  border-bottom: 1.5px solid var(--admin-border-color);
+}
+
+.table-crafty td {
+  padding: 14px 18px;
+  border-bottom: 1px solid #EEF3EE;
+  font-size: 0.92rem;
+}
+
+.table-crafty tbody tr:hover {
+  background-color: #F9FCF9;
+}
+
+/* -------------------------------------------------------------
+   MEDIA QUERIES (MOBILE / TABLET)
+   ------------------------------------------------------------- */
+@media (max-width: 991.98px) {
+  .admin-sidebar {
+    transform: translateX(-100%);
+  }
+  .admin-sidebar.show {
+    transform: translateX(0);
+  }
+  .admin-main {
+    margin-left: 0;
+  }
+}

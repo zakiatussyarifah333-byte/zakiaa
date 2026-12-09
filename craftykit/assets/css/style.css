@@ -1,0 +1,659 @@
+/* ==============================================================
+   CraftyKit - Modern DIY Aesthetics CSS Design System
+   Palet Warna: Sage Green, Pastel Green, White Gradient & Forest Accents
+   ============================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --ck-sage-primary: #4A7043;
+  --ck-sage-dark: #2F4D2A;
+  --ck-sage-deep: #1F381B;
+  --ck-sage-medium: #6B9463;
+  --ck-sage-light: #94B88D;
+  --ck-sage-pastel: #D1E7CD;
+  --ck-sage-tint: #EEF6ED;
+  --ck-sage-bg: #F7FAF7;
+  
+  --ck-white: #FFFFFF;
+  --ck-gray-100: #F4F6F4;
+  --ck-gray-200: #E6EAE5;
+  --ck-gray-300: #CFD7CE;
+  --ck-text-main: #243322;
+  --ck-text-muted: #647562;
+  --ck-text-light: #8E9F8C;
+
+  --ck-accent-coral: #E07A5F;
+  --ck-accent-gold: #DDA15E;
+
+  --ck-font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --ck-font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --ck-shadow-sm: 0 4px 12px rgba(47, 77, 42, 0.05);
+  --ck-shadow-md: 0 8px 24px rgba(47, 77, 42, 0.08);
+  --ck-shadow-lg: 0 16px 36px rgba(47, 77, 42, 0.12);
+  --ck-shadow-hover: 0 20px 40px rgba(47, 77, 42, 0.15);
+
+  --ck-radius-sm: 8px;
+  --ck-radius-md: 14px;
+  --ck-radius-lg: 20px;
+  --ck-radius-xl: 28px;
+}
+
+body {
+  font-family: var(--ck-font-body);
+  color: var(--ck-text-main);
+  background-color: var(--ck-white);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--ck-font-heading);
+  font-weight: 700;
+  color: var(--ck-sage-deep);
+  letter-spacing: -0.02em;
+}
+
+/* -------------------------------------------------------------
+   NAVBAR & HEADER
+   ------------------------------------------------------------- */
+.navbar-crafty {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--ck-sage-pastel);
+  padding: 14px 0;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand-crafty {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--ck-font-heading);
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: var(--ck-sage-deep) !important;
+  text-decoration: none;
+}
+
+.brand-icon-box {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, var(--ck-sage-medium), var(--ck-sage-dark));
+  color: var(--ck-white);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 10px rgba(47, 77, 42, 0.2);
+}
+
+.nav-link-crafty {
+  font-weight: 500;
+  color: var(--ck-text-main);
+  padding: 8px 16px !important;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+.nav-link-crafty:hover, .nav-link-crafty.active {
+  color: var(--ck-sage-primary) !important;
+  background-color: var(--ck-sage-tint);
+}
+
+.badge-cart {
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  background-color: var(--ck-accent-coral);
+  color: white;
+  border-radius: 50%;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 6px;
+}
+
+/* -------------------------------------------------------------
+   HERO SECTION GRADIENT
+   ------------------------------------------------------------- */
+.hero-crafty {
+  background: linear-gradient(135deg, #e7f3e6 0%, #f3f9f2 50%, #ffffff 100%);
+  padding: 70px 0 60px;
+  position: relative;
+  border-bottom: 1px solid var(--ck-sage-pastel);
+  overflow: hidden;
+}
+
+.hero-crafty::before {
+  content: '';
+  position: absolute;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(161, 193, 129, 0.25) 0%, rgba(255,255,255,0) 70%);
+  top: -100px;
+  left: -80px;
+  pointer-events: none;
+}
+
+.hero-crafty::after {
+  content: '';
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(209, 231, 205, 0.35) 0%, rgba(255,255,255,0) 70%);
+  bottom: -150px;
+  right: -100px;
+  pointer-events: none;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ck-white);
+  color: var(--ck-sage-primary);
+  border: 1px solid var(--ck-sage-pastel);
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  box-shadow: var(--ck-shadow-sm);
+  margin-bottom: 20px;
+}
+
+.hero-title {
+  font-size: 3.2rem;
+  line-height: 1.15;
+  margin-bottom: 18px;
+  color: var(--ck-sage-deep);
+}
+
+.hero-desc {
+  font-size: 1.15rem;
+  color: var(--ck-text-muted);
+  max-width: 540px;
+  margin-bottom: 30px;
+}
+
+.hero-banner-frame {
+  position: relative;
+  border-radius: var(--ck-radius-xl);
+  overflow: hidden;
+  box-shadow: var(--ck-shadow-lg);
+  border: 6px solid var(--ck-white);
+  transform: perspective(1000px) rotateY(-2deg) rotateX(1deg);
+  transition: transform 0.5s ease;
+}
+
+.hero-banner-frame:hover {
+  transform: perspective(1000px) rotateY(0deg) rotateX(0deg) scale(1.02);
+}
+
+.hero-banner-frame img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-floating-card {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  padding: 12px 20px;
+  border-radius: var(--ck-radius-md);
+  box-shadow: var(--ck-shadow-md);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--ck-sage-pastel);
+}
+
+/* -------------------------------------------------------------
+   BUTTONS & BADGES
+   ------------------------------------------------------------- */
+.btn-crafty-primary {
+  background: linear-gradient(135deg, var(--ck-sage-primary), var(--ck-sage-dark));
+  color: var(--ck-white);
+  border: none;
+  border-radius: var(--ck-radius-md);
+  padding: 12px 26px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 14px rgba(47, 77, 42, 0.25);
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-crafty-primary:hover {
+  color: var(--ck-white);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(47, 77, 42, 0.35);
+  background: linear-gradient(135deg, var(--ck-sage-medium), var(--ck-sage-primary));
+}
+
+.btn-crafty-outline {
+  background: var(--ck-white);
+  color: var(--ck-sage-primary);
+  border: 1.5px solid var(--ck-sage-primary);
+  border-radius: var(--ck-radius-md);
+  padding: 11px 24px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-crafty-outline:hover {
+  background: var(--ck-sage-tint);
+  color: var(--ck-sage-deep);
+  border-color: var(--ck-sage-dark);
+  transform: translateY(-2px);
+}
+
+.btn-crafty-sm {
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  border-radius: 10px;
+}
+
+/* Badge Tingkat Kesulitan */
+.badge-diff-pemula {
+  background-color: #E8F5E9;
+  color: #2E7D32;
+  border: 1px solid #C8E6C9;
+}
+.badge-diff-menengah {
+  background-color: #FFF8E1;
+  color: #F57F17;
+  border: 1px solid #FFE082;
+}
+.badge-diff-mahir {
+  background-color: #FBE9E7;
+  color: #D84315;
+  border: 1px solid #FFCCBC;
+}
+
+/* Badge Status Pesanan */
+.badge-status-menunggu-pembayaran {
+  background-color: #FFF3CD;
+  color: #856404;
+  border: 1px solid #FFEEBA;
+}
+.badge-status-menunggu-verifikasi {
+  background-color: #D1ECF1;
+  color: #0C5460;
+  border: 1px solid #BEE5EB;
+}
+.badge-status-diproses {
+  background-color: #CCE5FF;
+  color: #004085;
+  border: 1px solid #B8DAFF;
+}
+.badge-status-dikirim {
+  background-color: #E2E3E5;
+  color: #383D41;
+  border: 1px solid #D6D8DB;
+}
+.badge-status-selesai {
+  background-color: #D4EDDA;
+  color: #155724;
+  border: 1px solid #C3E6CB;
+}
+.badge-status-dibatalkan {
+  background-color: #F8D7DA;
+  color: #721C24;
+  border: 1px solid #F5C6CB;
+}
+
+/* -------------------------------------------------------------
+   KARTU PRODUK (PRODUCT CARD)
+   ------------------------------------------------------------- */
+.card-product {
+  background: var(--ck-white);
+  border: 1px solid var(--ck-sage-pastel);
+  border-radius: var(--ck-radius-lg);
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+  box-shadow: var(--ck-shadow-sm);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+}
+
+.card-product:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--ck-shadow-hover);
+  border-color: var(--ck-sage-light);
+}
+
+.card-product-img-wrap {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+  background-color: var(--ck-sage-bg);
+}
+
+.card-product-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card-product:hover .card-product-img-wrap img {
+  transform: scale(1.08);
+}
+
+.card-product-badge-top {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.card-product-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-product-category {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--ck-sage-medium);
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.card-product-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ck-sage-deep);
+  margin-bottom: 8px;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  height: 2.7em;
+}
+
+.card-product-title a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.card-product-title a:hover {
+  color: var(--ck-sage-primary);
+}
+
+.card-product-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.8rem;
+  color: var(--ck-text-muted);
+  margin-bottom: 14px;
+}
+
+.card-product-price {
+  font-family: var(--ck-font-heading);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--ck-sage-dark);
+}
+
+.card-product-footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 1px dashed var(--ck-gray-200);
+}
+
+/* -------------------------------------------------------------
+   KATEGORI CARD (CATEGORY PILL / CARD)
+   ------------------------------------------------------------- */
+.card-category {
+  background: var(--ck-white);
+  border: 1px solid var(--ck-sage-pastel);
+  border-radius: var(--ck-radius-md);
+  padding: 20px 16px;
+  text-align: center;
+  transition: all 0.25s ease;
+  text-decoration: none;
+  display: block;
+  box-shadow: var(--ck-shadow-sm);
+}
+
+.card-category:hover {
+  background: var(--ck-sage-tint);
+  border-color: var(--ck-sage-light);
+  transform: translateY(-4px);
+  box-shadow: var(--ck-shadow-md);
+}
+
+.category-icon {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 12px;
+  background: linear-gradient(135deg, var(--ck-sage-pastel), #f0f7ef);
+  color: var(--ck-sage-primary);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.card-category:hover .category-icon {
+  background: var(--ck-sage-primary);
+  color: var(--ck-white);
+  transform: scale(1.1);
+}
+
+.category-name {
+  font-family: var(--ck-font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--ck-sage-deep);
+  margin-bottom: 4px;
+}
+
+.category-count {
+  font-size: 0.78rem;
+  color: var(--ck-text-muted);
+}
+
+/* -------------------------------------------------------------
+   FEATURES & KEUNGGULAN TOKO
+   ------------------------------------------------------------- */
+.feature-box {
+  background: var(--ck-white);
+  border: 1px solid var(--ck-sage-pastel);
+  border-radius: var(--ck-radius-lg);
+  padding: 28px 24px;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.feature-box:hover {
+  border-color: var(--ck-sage-light);
+  box-shadow: var(--ck-shadow-md);
+  transform: translateY(-4px);
+}
+
+.feature-icon-wrapper {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  background: var(--ck-sage-tint);
+  color: var(--ck-sage-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin-bottom: 18px;
+}
+
+/* -------------------------------------------------------------
+   TESTIMONIALS
+   ------------------------------------------------------------- */
+.card-testimonial {
+  background: var(--ck-white);
+  border: 1px solid var(--ck-sage-pastel);
+  border-radius: var(--ck-radius-lg);
+  padding: 24px;
+  box-shadow: var(--ck-shadow-sm);
+  height: 100%;
+}
+
+.testi-stars {
+  color: var(--ck-accent-gold);
+  margin-bottom: 12px;
+}
+
+/* -------------------------------------------------------------
+   AUTH PAGES (LOGIN & REGISTER)
+   ------------------------------------------------------------- */
+.auth-wrapper {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #e8f5e9 0%, #f4f9f4 50%, #ffffff 100%);
+  padding: 40px 15px;
+}
+
+.auth-card {
+  background: var(--ck-white);
+  border-radius: var(--ck-radius-xl);
+  border: 1px solid var(--ck-sage-pastel);
+  box-shadow: var(--ck-shadow-lg);
+  padding: 40px 36px;
+}
+
+.form-control-crafty {
+  border: 1.5px solid var(--ck-gray-300);
+  border-radius: var(--ck-radius-md);
+  padding: 12px 16px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  background-color: var(--ck-white);
+}
+
+.form-control-crafty:focus {
+  border-color: var(--ck-sage-primary);
+  box-shadow: 0 0 0 4px rgba(74, 112, 67, 0.15);
+  background-color: var(--ck-white);
+}
+
+.input-group-password {
+  position: relative;
+}
+
+.btn-toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: var(--ck-text-muted);
+  cursor: pointer;
+  z-index: 10;
+  font-size: 1.1rem;
+}
+
+/* -------------------------------------------------------------
+   FOOTER
+   ------------------------------------------------------------- */
+.footer-crafty {
+  background: linear-gradient(180deg, #f7faf7 0%, #ebf4ea 100%);
+  border-top: 1px solid var(--ck-sage-pastel);
+  padding: 60px 0 25px;
+  color: var(--ck-text-main);
+  margin-top: 80px;
+}
+
+.footer-link {
+  color: var(--ck-text-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.92rem;
+}
+
+.footer-link:hover {
+  color: var(--ck-sage-primary);
+  padding-left: 4px;
+}
+
+.social-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--ck-white);
+  border: 1px solid var(--ck-sage-pastel);
+  color: var(--ck-sage-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.social-btn:hover {
+  background: var(--ck-sage-primary);
+  color: var(--ck-white);
+  transform: translateY(-2px);
+}
+
+/* -------------------------------------------------------------
+   RESPONSIVE
+   ------------------------------------------------------------- */
+@media (max-width: 991.98px) {
+  .hero-title {
+    font-size: 2.4rem;
+  }
+  .hero-banner-frame img {
+    height: 300px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+  .hero-crafty {
+    padding: 40px 0;
+  }
+  .auth-card {
+    padding: 26px 20px;
+  }
+}
